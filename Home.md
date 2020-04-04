@@ -1,1 +1,1 @@
-Welcome to the lab04 wiki!
+Welcome to the [[Block Ball]] wiki!
