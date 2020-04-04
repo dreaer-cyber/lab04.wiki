@@ -1,15 +1,15 @@
 # Геймплей
 В самом начале игра может показаться сумбурной и слишком быстрой, но это пока не привыкните.
 ***
-https://user-images.githubusercontent.com/61991772/78450934-f5d28380-768a-11ea-9248-5934fb99bac6.png
+![](https://user-images.githubusercontent.com/61991772/78450934-f5d28380-768a-11ea-9248-5934fb99bac6.png)
 ***
 
 Чем больше будете играть, тем более простым будет управление и результат будет лучше
 ***
-https://user-images.githubusercontent.com/61991772/78450979-37632e80-768b-11ea-8d48-9af09c2b120b.png
+![]https://user-images.githubusercontent.com/61991772/78450979-37632e80-768b-11ea-8d48-9af09c2b120b.png
 ***
 Когда вы полностью поймёте физику движения всех объектов, вы станете мастером игры и будете набирать поразительное количество очков.
 ***
-https://user-images.githubusercontent.com/61991772/78451065-d38d3580-768b-11ea-93c7-ce4717f6324b.png
+![]https://user-images.githubusercontent.com/61991772/78451065-d38d3580-768b-11ea-93c7-ce4717f6324b.png
 ***
 # [[Block Ball]]
